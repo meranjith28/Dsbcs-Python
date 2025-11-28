@@ -38,7 +38,7 @@ PROCEDURE
 •	Verify the generated waveform using Tabulation and Model Waveform
 
 Program
-
+```
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -79,7 +79,7 @@ plt.ylabel("Amplitude")
 # Layout and show
 plt.tight_layout()
 plt.show()
-
+```
 Output Graph:
 
 ![WhatsApp Image 2025-11-28 at 19 55 30_3ea3edb8](https://github.com/user-attachments/assets/a3072afe-211f-4ae9-8c2c-22614900d1e2)
